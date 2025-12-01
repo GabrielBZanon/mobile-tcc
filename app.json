@@ -1,26 +1,29 @@
 {
   "expo": {
-    "name": "mobile-tcc",
-    "slug": "mobile-tcc",
+    "name": "Sistema Gestão",
+    "slug": "sistema-gestao",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/splash.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.suaempresa.sistemagestao"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#1976D2"
       },
-      "edgeToEdgeEnabled": true
+      "package": "com.suaempresa.sistemagestao"
     },
     "web": {
       "favicon": "./assets/favicon.png"
